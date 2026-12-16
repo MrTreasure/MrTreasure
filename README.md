@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="assets/avatar.jpg" width="112" alt="MrTreasure avatar" />
-
-# Hi, I'm 骏良 · MrTreasure
+# Hi, I'm 骏良
 
 **Agent Engineer · Vibe Coding · Developer Tools**
 
 Building agents that turn ideas into working applications.
 
-[简历 / Resume](https://resume.mrtreasure.cc/) · [QMuse](https://www.qmuse.cn/) · [Email](mailto:treasurewmj@foxmail.com)
+[简历 / Resume](https://resume.mrtreasure.cc/) · [Email](mailto:treasurewmj@foxmail.com)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -33,6 +31,7 @@ Building agents that turn ideas into working applications.
 
 | Project | What I build |
 | --- | --- |
+| QMuse · AI 应用创作与发布平台 | 参与 Agent 核心能力与沙箱基础设施建设，包括任务规划、工具调用、自我纠错与运行观测；独立负责基于 Taro 的微信 / 支付宝小程序生成与提审链路。 |
 | [文档 Agent 工作台](https://github.com/MrTreasure/document-agent-workbench) | 从真实书籍处理系统拆出的 AI 工作流案例：原文到译文与词汇学习记录，包含来源校验、节点事件、持久缓存、JSONL 导出和无需密钥的离线演示。 |
 | [CloudCLI · NAS 扩展](https://github.com/MrTreasure/cloudcli) | 基于开源 CloudCLI / Claude Code UI 持续扩展，面向 NAS 自托管与远程开发，提供浏览器中的项目、会话管理与 Codex 等编程 Agent 接入。 |
 | [战争雷霆研发工作台](https://github.com/MrTreasure/war-thunder-workbench) | 玩家研发规划与数据工具：十国科技树、研发点计算、出击队列、战术地图、公开战绩与 AI 战报。 |
@@ -41,7 +40,6 @@ Building agents that turn ideas into working applications.
 
 - **2020.10 — 至今 · 蚂蚁集团** — Agent 工程、业务架构与前端架构；目前专注 QMuse 的 Agent 核心能力和运行基础设施。
 - **2018.09 — 2020.10 · 阿里本地生活** — 中后台工程、可视化报表与大数据筛选平台。
-- **2017.10 — 2018.09 · 深圳竹云科技** — 身份认证管理系统、Vue 组件化与前后端分离。
 
 ## Languages & tools
 
