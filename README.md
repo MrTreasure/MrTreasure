@@ -12,7 +12,8 @@ Building agents that turn ideas into working applications.
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pi](https://img.shields.io/badge/Pi-6C5CE7?style=flat-square)
 
 </div>
 
@@ -44,7 +45,7 @@ Building agents that turn ideas into working applications.
 ## Languages & tools
 
 **Engineering:** TypeScript · JavaScript · Go · Node.js · React · Vue · Taro  
-**Agent systems:** LangGraph · Tool Calling · RAG · Skills · Context Management  
+**Agent systems:** LangChain · Pi · LangGraph · Tool Calling · RAG · Skills · Context Management  
 **Delivery:** Docker · Nginx · PostgreSQL · Cloudflare
 
 ---
