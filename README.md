@@ -30,12 +30,12 @@ Building agents that turn ideas into working applications.
 
 ## Selected projects
 
-| Project | What I build |
+| Project | Key engineering |
 | --- | --- |
-| QMuse · AI 应用创作与发布平台 | 参与 Agent 核心能力与沙箱基础设施建设，包括任务规划、工具调用、自我纠错与运行观测；独立负责基于 Taro 的微信 / 支付宝小程序生成与提审链路。 |
-| [文档 Agent 工作台](https://github.com/MrTreasure/document-agent-workbench) | 从真实书籍处理系统拆出的 AI 工作流案例：原文到译文与词汇学习记录，包含来源校验、节点事件、持久缓存、JSONL 导出和无需密钥的离线演示。 |
-| [CloudCLI · NAS 扩展](https://github.com/MrTreasure/cloudcli) | 基于开源 CloudCLI / Claude Code UI 持续扩展，面向 NAS 自托管与远程开发，提供浏览器中的项目、会话管理与 Codex 等编程 Agent 接入。 |
-| [战争雷霆研发工作台](https://github.com/MrTreasure/war-thunder-workbench) | 玩家研发规划与数据工具：十国科技树、研发点计算、出击队列、战术地图、公开战绩与 AI 战报。 |
+| QMuse · AI 应用创作与发布平台 | **Agent 编排与执行基础设施**：建设 Plan Mode、Tool Calling 与自我纠错链路，以沙箱 / Harness 支撑隔离执行、状态保持及 Workspace LRU 调度；通过运行埋点观测响应耗时、执行性能与 Token 消耗，并基于 Taro 打通双端小程序生成与提审。 |
+| [文档 Agent 工作台](https://github.com/MrTreasure/document-agent-workbench) | **可追溯的 AI 数据流水线**：将文档处理拆为可观测的工作流节点，通过来源校验、持久缓存与节点事件追踪输入输出；结合翻译和语境词义处理生成结构化学习数据，以 JSONL 导出与无密钥离线演示支持复现。 |
+| [CloudCLI · NAS 扩展](https://github.com/MrTreasure/cloudcli) | **编程 Agent 的会话接入与调度**：基于开源 CloudCLI / Claude Code UI 扩展 NAS 自托管能力，接入 Codex 原生会话协议；结合持久队列与运行中输入追加机制，协调多轮对话、任务执行和会话恢复。 |
+| [战争雷霆研发工作台](https://github.com/MrTreasure/war-thunder-workbench) | **官方 API 整合与 AI 决策分析**：整合官方 API 接口及游戏数据，将玩家战绩与载具研发信息关联分析；使用 AI 提炼玩家人群画像、识别玩法偏好与能力特点，结合当前研发进度给出针对性的载具选择与研发路线建议。 |
 
 ## Experience
 
