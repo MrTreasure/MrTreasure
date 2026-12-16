@@ -21,7 +21,7 @@ Building agents that turn ideas into working applications.
 
 我是骏良，目前在 **蚂蚁集团 · 支付宝体验技术部**从事 Agent 工程，参与 **QMuse · AI 应用创作与发布平台**建设。从前端与业务架构走向 Agent 工程，我关注如何把自然语言需求变成可运行、可迭代、可发布的产品。
 
-- **Agent orchestration** — Plan Mode、Tool Calling、LangGraph 多智能体协作，以及错误知识召回与自我纠错。
+- **Agent orchestration** — Pi / pi-agent-core、Plan Mode 与 Tool Calling；重构 LangGraph 核心链路，定制上下文压缩与 interrupt 中断协议，兼顾执行效率和原有项目无感升级。
 - **Sandbox & Harness** — 环境初始化、隔离执行、状态保持、资源回收与 Workspace LRU 调度。
 - **Vibe Coding** — 生成原生代码，支持 Web、H5、PPT 和小程序；独立负责基于 Taro 的微信 / 支付宝小程序生成与提审链路。
 - **Reliability & observability** — 关注首 Token 响应、执行性能、纠错效果与 Token 消耗，让工程优化有据可查。
@@ -32,7 +32,7 @@ Building agents that turn ideas into working applications.
 
 | Project | Key engineering |
 | --- | --- |
-| QMuse · AI 应用创作与发布平台 | **Agent 编排与执行基础设施**：建设 Plan Mode、Tool Calling 与自我纠错链路，以沙箱 / Harness 支撑隔离执行、状态保持及 Workspace LRU 调度；通过运行埋点观测响应耗时、执行性能与 Token 消耗，并基于 Taro 打通双端小程序生成与提审。 |
+| QMuse · AI 应用创作与发布平台 | **Pi 架构重构与 Agent 执行基础设施**：使用 Pi 架构重构原 LangGraph 核心链路，有效减少工具调用次数与 Token 消耗；基于 pi-agent-core 重新定制上下文压缩与 interrupt 中断协议，支持原 LangGraph 项目无感升级。同时建设沙箱 / Harness、Workspace LRU 调度与运行观测，并基于 Taro 打通双端小程序生成与提审。 |
 | [文档 Agent 工作台](https://github.com/MrTreasure/document-agent-workbench) | **可追溯的 AI 数据流水线**：将文档处理拆为可观测的工作流节点，通过来源校验、持久缓存与节点事件追踪输入输出；结合翻译和语境词义处理生成结构化学习数据，以 JSONL 导出与无密钥离线演示支持复现。 |
 | [CloudCLI · NAS 扩展](https://github.com/MrTreasure/cloudcli) | **编程 Agent 的会话接入与调度**：基于开源 CloudCLI / Claude Code UI 扩展 NAS 自托管能力，接入 Codex 原生会话协议；结合持久队列与运行中输入追加机制，协调多轮对话、任务执行和会话恢复。 |
 | [战争雷霆研发工作台](https://github.com/MrTreasure/war-thunder-workbench) | **官方 API 整合与 AI 决策分析**：整合官方 API 接口及游戏数据，将玩家战绩与载具研发信息关联分析；使用 AI 提炼玩家人群画像、识别玩法偏好与能力特点，结合当前研发进度给出针对性的载具选择与研发路线建议。 |
